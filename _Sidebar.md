@@ -7,9 +7,30 @@
     <li><a href="https://naver.com">🖼Prototype</a></li>
   </ul>
 <h1> 🎨Agile Process </h1>
-    <div class="scrum">🧘‍♂️Scrum</div>
-    <div class="discussion">🗨Discussion</div>
-    <div class="meet_log">📰Meeting Log</div>
+    <details>
+       <summary>
+          🧘‍♂️Scrum
+       </summary>
+       <ul>
+         <li><a href="https://naver.com">210799 스크럼</a></li>
+       </ul>
+    </details>
+    <details>
+       <summary>
+          🗨Discussion
+       </summary>
+       <ul>
+         <li><a href="https://naver.com">SWR로 fetch + 상태관리 하는법</a></li>
+       </ul>
+    </details>
+    <details>
+       <summary>
+          📰Meeting Log
+       </summary>
+       <ul>
+         <li><a href="https://naver.com">210715 회의록</a></li>
+       </ul>
+    </details>
 <h1> 📚Ground Rule </h1>
   <ul>
     <li><a href="https://naver.com">Team Rule</a></li>
