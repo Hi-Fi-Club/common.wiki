@@ -20,5 +20,5 @@
 
 <script>
    const scrum = document.querySelector("#scrum");
-   console.log(scrum)
+   scrum.addEventListener('click', console.log('hi'));
 </script>
