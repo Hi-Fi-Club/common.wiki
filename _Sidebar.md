@@ -18,7 +18,3 @@
     <li><a href="https://naver.com">Coding Convention</a></li>
   </ul>
 
-<script>
-   const scrum = document.querySelector("#scrum");
-   scrum.addEventListener('click', console.log('hi'));
-</script>
