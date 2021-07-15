@@ -6,7 +6,7 @@
     <li><a href="https://naver.com">🎬 Demo</a></li>
     <li><a href="https://naver.com">🖼 Prototype</a></li>
   </ul>
-<h1> 🎨Agile Process </h1>
+<h1> 🎨 Agile Process </h1>
     <details>
        <summary>
           🧘‍♂️ Scrum
