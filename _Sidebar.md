@@ -1,15 +1,15 @@
 <h1><a href="https://github.com/Hi-Fi-Club/common/wiki">Home</a></h1>
 <h1> 📆Planning </h1>
   <ul>
-    <li><a href="https://naver.com">🛠Skill spec</a></li>
-    <li><a href="https://naver.com">📑Feature list</a></li>
-    <li><a href="https://naver.com">🎬Demo</a></li>
-    <li><a href="https://naver.com">🖼Prototype</a></li>
+    <li><a href="https://naver.com">🛠 Skill spec</a></li>
+    <li><a href="https://naver.com">📑 Feature list</a></li>
+    <li><a href="https://naver.com">🎬 Demo</a></li>
+    <li><a href="https://naver.com">🖼 Prototype</a></li>
   </ul>
 <h1> 🎨Agile Process </h1>
     <details>
        <summary>
-          🧘‍♂️Scrum
+          🧘‍♂️ Scrum
        </summary>
        <ul>
          <li><a href="https://naver.com">210799 스크럼</a></li>
@@ -17,7 +17,7 @@
     </details>
     <details>
        <summary>
-          🗨Discussion
+          🗨 Discussion
        </summary>
        <ul>
          <li><a href="https://naver.com">SWR로 fetch + 상태관리 하는법</a></li>
@@ -25,13 +25,13 @@
     </details>
     <details>
        <summary>
-          📰Meeting Log
+          📰 Meeting Log
        </summary>
        <ul>
          <li><a href="https://naver.com">210715 회의록</a></li>
        </ul>
     </details>
-<h1> 📚Ground Rule </h1>
+<h1> 📚 Ground Rule </h1>
   <ul>
     <li><a href="https://naver.com">Team Rule</a></li>
     <li><a href="https://naver.com">GitHub Rule</a></li>
