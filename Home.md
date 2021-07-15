@@ -9,6 +9,7 @@
 |소개를 써주세요          |소개를 써주세요    | 소개를 써주세요      | [INFP🕊](https://www.16personalities.com/ko/%EC%84%B1%EA%B2%A9%EC%9C%A0%ED%98%95-infp) | 소개를 써주세요
 
 
+<br />
 
 ---
 > 프로젝트 세부정보는 사이드바를 이용해주세요 ➡ 
