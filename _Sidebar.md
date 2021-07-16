@@ -28,7 +28,7 @@
           📰 Meeting Log
        </summary>
        <ul>
-         <li><a href="https://github.com/Hi-Fi-Club/common/wiki/07.15-%ED%9A%8C%EC%9D%98">210716 회의록</a></li>
+         <li><a href="https://github.com/Hi-Fi-Club/common/wiki/07.16-회의">210716 회의록</a></li>
        </ul>
     </details>
 <h1> 📚 Ground Rule </h1>
