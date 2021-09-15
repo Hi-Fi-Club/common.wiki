@@ -9,7 +9,7 @@
 <h1> 🎨 Agile Process </h1>
  <details>
        <summary>
-          📜 기술문서 공유
+          📜 Share Knowledge
        </summary>
        <ul>
          <li><a href="https://medium.com/dtevangelist/scrum-dfc6523a3604">애자일 Scrum 이해하기</a></li>
