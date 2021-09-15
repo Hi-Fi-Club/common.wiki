@@ -21,7 +21,6 @@
        </summary>
        <ul>
          <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-09-15">2021-09-15</a></li>
-
        </ul>
     </details>
     <details>
