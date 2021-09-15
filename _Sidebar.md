@@ -7,6 +7,15 @@
     <li><a href="https://naver.com">🖼 Prototype</a></li>
   </ul>
 <h1> 🎨 Agile Process </h1>
+ <details>
+       <summary>
+          📜 기술문서 공유
+       </summary>
+       <ul>
+         <li><a href="https://medium.com/dtevangelist/scrum-dfc6523a3604">애자일 Scrum 이해하기</a></li>
+         <li><a href="https://medium.com/dtevangelist/devops-jira%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85-2%EB%B6%80-50a28407cf96">JIRA를 활용한 협업</a></li>
+       </ul>
+    </details>
     <details>
        <summary>
           🗨 Discussion
