@@ -28,7 +28,7 @@
           📰 Meeting Log
        </summary>
        <ul>
-         <li><a href="https://github.com/Hi-Fi-Club/common/wiki/07.16-회의">210716 회의록</a></li>
+         <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-07-16">210716 회의록</a></li>
          <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-09-15">210915 회의록</a></li>
        </ul>
     </details>
