@@ -4,7 +4,7 @@
     <li><a href="https://naver.com">🛠 Skill spec</a></li>
     <li><a href="https://naver.com">📑 Feature list</a></li>
     <li><a href="https://naver.com">🎬 Demo</a></li>
-    <li><a href="https://naver.com">🖼 Prototype</a></li>
+    <li><a href="https://www.figma.com/file/Qj2sTjNXQttMfMqSzppaPm/Prototype?node-id=0%3A1">🖼 Prototype</a></li>
   </ul>
 <h1> 🎨 Agile Process </h1>
  <details>
