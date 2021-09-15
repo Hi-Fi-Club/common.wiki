@@ -9,18 +9,10 @@
 <h1> 🎨 Agile Process </h1>
     <details>
        <summary>
-          🧘‍♂️ Scrum
-       </summary>
-       <ul>
-         <li><a href="https://naver.com">210799 스크럼</a></li>
-       </ul>
-    </details>
-    <details>
-       <summary>
           🗨 Discussion
        </summary>
        <ul>
-         <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-09-15">2021-09-15</a></li>
+         <li><a href="https://github.com/Hi-Fi-Club/common/discussions/4">refresh token 이 필요할까?</a></li>
        </ul>
     </details>
     <details>
@@ -29,6 +21,7 @@
        </summary>
        <ul>
          <li><a href="https://github.com/Hi-Fi-Club/common/wiki/07.16-회의">210716 회의록</a></li>
+         <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-09-15">210915 회의록</a></li>
        </ul>
     </details>
 <h1> 📚 Ground Rule </h1>
