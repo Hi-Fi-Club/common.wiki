@@ -11,6 +11,10 @@
 
 <br />
 
+# 📀Hi-Fi 저장소📀
+- Hi-Fi **Backend**  [저장소](https://github.com/Hi-Fi-Club/BE) / [Wiki](https://github.com/Hi-Fi-Club/BE/wiki) / [Discussions](https://github.com/Hi-Fi-Club/BE/discussions)
+- Hi-Fi **Frontend**  [저장소](https://github.com/Hi-Fi-Club/FE) / [Wiki](https://github.com/Hi-Fi-Club/FE/wiki) / [Discussions](https://github.com/Hi-Fi-Club/FE/discussions)
+
 ---
 > 프로젝트 세부정보는 사이드바를 이용해주세요 ➡ 
 ---
