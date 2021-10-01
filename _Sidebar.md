@@ -1,8 +1,8 @@
 <h1><a href="https://github.com/Hi-Fi-Club/common/wiki">Home</a></h1>
 <h1> 📆 Planning </h1>
   <ul>
-    <li><a href="https://naver.com">🛠 Skill spec</a></li>
-    <li><a href="https://naver.com">📑 Backlog</a></li>
+    <!--<li><a href="https://naver.com">🛠 Skill spec</a></li>-->
+    <li><a href="https://docs.google.com/spreadsheets/d/14MUUb2WoEy9DQ21XP7dWKrCmd-KZnWZDsGwa8psQaxQ/edit?usp=sharing">📑 Backlog</a></li>
     <li><a href="https://www.figma.com/file/Qj2sTjNXQttMfMqSzppaPm/Prototype?node-id=0%3A1">🖼 Prototype</a></li>
   </ul>
 <h1> 🎨 Agile Process </h1>
@@ -39,6 +39,7 @@
          <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-10-01">211001 회의록</a></li>
        </ul>
     </details>
+<!--
 <h1> 📚 Ground Rule </h1>
   <ul>
     <li><a href="https://naver.com">Team Rule</a></li>
@@ -46,4 +47,4 @@
     <li><a href="https://naver.com">Commit Convention</a></li>
     <li><a href="https://naver.com">Coding Convention</a></li>
   </ul>
-
+-->
