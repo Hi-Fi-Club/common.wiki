@@ -37,6 +37,7 @@
          <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-09-15">210915 회의록</a></li>
          <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-09-24">210924 회의록</a></li>
          <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-10-01">211001 회의록</a></li>
+         <li><a href="https://github.com/Hi-Fi-Club/common/wiki/2021-11-02">211102 회의록</a></li>
        </ul>
     </details>
 <!--
